@@ -1,0 +1,110 @@
+{
+    "System": {
+        "Event": {
+            "count": {
+                "output": [
+                    {
+                        "role": "ROLE_SYSTEM",
+                        "property": [
+                            "uuid",
+                            "#class",
+                            "action",
+                            "options"
+                        ]
+                    }
+                ]
+            },
+            "create": {
+                "output": [
+                  {
+                    "role": "ROLE_SYSTEM",
+                    "property": [
+                      "uuid",
+                      "#class",
+                      "action",
+                      "options"
+                    ]
+                  }
+                ]
+            },
+            "list": {
+                "output": [
+                  {
+                    "role": "ROLE_SYSTEM",
+                    "property": [
+                      "uuid",
+                      "#class",
+                      "action",
+                      "options"
+                    ]
+                  }
+                ]
+            },
+            "page": {
+                "output": [
+                  {
+                    "role": "ROLE_SYSTEM",
+                    "property": [
+                      "uuid",
+                      "#class",
+                      "action",
+                      "options"
+                    ]
+                  }
+                ]
+            },
+            "patch": {
+                "output": [
+                  {
+                    "role": "ROLE_SYSTEM",
+                    "property": [
+                      "uuid",
+                      "#class",
+                      "action",
+                      "options"
+                    ]
+                  }
+                ]
+            },
+            "put": {
+                "output": [
+                  {
+                    "role": "ROLE_SYSTEM",
+                    "property": [
+                      "uuid",
+                      "#class",
+                      "action",
+                      "options"
+                    ]
+                  }
+                ]
+            },
+            "read": {
+                "output": [
+                  {
+                    "role": "ROLE_SYSTEM",
+                    "property": [
+                      "uuid",
+                      "#class",
+                      "action",
+                      "options"
+                    ]
+                  }
+                ]
+            },
+            "record": {
+                "output": [
+                  {
+                    "role": "ROLE_SYSTEM",
+                    "property": [
+                      "uuid",
+                      "#class",
+                      "action",
+                      "options"
+                    ]
+                  }
+                ]
+            }
+        }
+    }
+}
