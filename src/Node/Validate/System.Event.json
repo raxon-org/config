@@ -1,0 +1,63 @@
+{
+    "System": {
+        "Event": {
+            "create": {
+                "validate": {
+                    "uuid": [
+                        {
+                            "is.uuid": true
+                        }
+                    ],
+                    "#class": [
+                        {
+                            "is.unique": {
+                                "class": "System.Event",
+                                "attribute": [
+                                    "#class"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            "put": {
+                "validate": {
+                    "uuid": [
+                        {
+                            "is.uuid": true
+                        }
+                    ],
+                    "#class": [
+                        {
+                            "is.unique": {
+                                "class": "System.Event",
+                                "attribute": [
+                                    "#class"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            "patch": {
+                "validate": {
+                    "uuid": [
+                        {
+                            "is.uuid": true
+                        }
+                    ],
+                    "#class": [
+                        {
+                            "is.unique": {
+                                "class": "System.Event",
+                                "attribute": [
+                                    "#class"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}
