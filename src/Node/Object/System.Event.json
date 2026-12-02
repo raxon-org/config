@@ -37,8 +37,6 @@
             }
         ]
     },
-    "is.unique": [
-        "uuid"
-    ],
+    "is.unique": [],
     "relation": []
 }
